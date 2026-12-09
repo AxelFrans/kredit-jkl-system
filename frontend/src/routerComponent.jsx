@@ -1,5 +1,5 @@
 import React from "react";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./component/Navbar";
 import PengajuanPage from "./pages/PengajuanPage";
 import DashboardApprovalPage from "./pages/DashboardApprovalPage";
@@ -7,7 +7,7 @@ import LoginPage from "./pages/LoginPage";
 
 export default function RouterComponent() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
         <Navbar />
 
@@ -34,6 +34,6 @@ export default function RouterComponent() {
           </div>
         </footer>
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
